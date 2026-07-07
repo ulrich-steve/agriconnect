@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Maïs App",
+    "slug": "mais-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/maize-icon.png",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#166534"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/your-project-id"
+    },
+    "android": {
+      "package": "com.ulrich.maisapp",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "com.ulrich.maisapp",
+      "buildNumber": "1.0.0"
+    },
+    "web": {
+      "favicon": "./assets/images/maize-icon.png"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
